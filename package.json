@@ -1,0 +1,43 @@
+{
+  "name": "the-hollow-cabin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A 1-4 player cooperative psychological horror game in the browser, played through a cursed card table.",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "voices": "node tools/fetch-voices.mjs",
+    "predev": "node tools/fetch-voices.mjs",
+    "prebuild": "node tools/fetch-voices.mjs",
+    "dev": "concurrently -k -n server,client -c yellow,cyan \"tsx watch server/index.ts\" \"vite\"",
+    "build": "vite build && esbuild server/index.ts --bundle --platform=node --format=esm --packages=external --outfile=dist/server.js",
+    "start": "node dist/server.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:e2e": "tsx tests/e2e/run.ts",
+    "bake": "tsx tools/bake-textures.ts && tsx tools/bake-models.ts && tsx tools/bake-audio.ts && tsx tools/bake-menu.ts"
+  },
+  "dependencies": {
+    "selfsigned": "5.5.0",
+    "socket.io": "4.8.4"
+  },
+  "devDependencies": {
+    "@fontsource/im-fell-english": "5.3.1",
+    "@fontsource/im-fell-english-sc": "5.3.1",
+    "@fontsource/special-elite": "5.3.1",
+    "@types/node": "22.15.0",
+    "@types/three": "0.188.0",
+    "concurrently": "10.1.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0",
+    "sharp": "0.35.6",
+    "socket.io-client": "4.8.4",
+    "three": "0.188.0",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
+  }
+}

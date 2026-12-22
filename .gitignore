@@ -1,0 +1,7 @@
+node_modules
+dist
+*.log
+.tmp*
+tests/e2e/out
+.cert
+tools/voice-links.json

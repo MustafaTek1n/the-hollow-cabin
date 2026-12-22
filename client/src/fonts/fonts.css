@@ -1,0 +1,4 @@
+/* Hollow Fell is IM Fell English with the Turkish letters it lacks; see tools/fonts/make-fonts.py and OFL.txt. */
+@font-face { font-family: "Hollow Fell"; src: url("./HollowFell-Regular.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Hollow Fell"; font-style: italic; src: url("./HollowFell-Italic.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Hollow Fell SC"; src: url("./HollowFellSC-Regular.woff2") format("woff2"); font-display: swap; }
