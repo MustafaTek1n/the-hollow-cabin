@@ -16,5 +16,5 @@ await Promise.all(todo.map(async (f) => {
 }));
 writeFileSync(`${DIR}/index.json`, JSON.stringify(readdirSync(DIR).filter((f) => f.endsWith('.mp3')).map((f) => f.slice(0, -4)).sort())); // what the game may ask for
 if (got) console.log(`Seslendirme: ${got} kayıt indirildi.`);
-if (failed.length) console.warn(`Seslendirme: ${failed.length} kayıt indirilemedi, bu replikler yalnızca yazıyla görünecek.\n  ${failed.join('\n  ')}\n  Bağlantıların süresi dolmuş olabilir; README'deki "Seslendirme" bölümüne bak.`);
+if (failed.length) console.warn(`Seslendirme: ${failed.length} kayıt indirilemedi, bu replikler yalnızca yazıyla görünecek.\n  ${failed.join('\n  ')}\n  Bağlantıların süresi dolmuş olabilir; docs/KURULUM.md içindeki "Seslendirme" bölümüne bak.`);
 if (!todo.length) console.log('Seslendirme: bütün kayıtlar yerinde.');

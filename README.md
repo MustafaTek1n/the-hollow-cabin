@@ -1,110 +1,137 @@
-# The Hollow Cabin
+<p align="center">
+  <img src="docs/media/banner.jpg" alt="The Hollow Cabin: kart masasının arkasında bekleyen Uzun Misafir" width="100%">
+</p>
 
-Bir ile dört kişinin tarayıcıda birlikte oynadığı, birinci şahıs bakışlı korku oyunu. Marrow ailesi dış kapısını kumarda kaybetti. Şimdi onların masasındasın: kartlarla kabini oda oda büyüt, kapıyı kapalı tutan üç mührü kır ve kaç.
+<p align="center">
+  <img alt="Three.js 0.188" src="https://img.shields.io/badge/Three.js-0.188-7a3b1e?style=flat-square&logo=threedotjs&logoColor=e9dcb8&labelColor=1a110b">
+  <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-7a3b1e?style=flat-square&logo=typescript&logoColor=e9dcb8&labelColor=1a110b">
+  <img alt="Node.js 20.19+" src="https://img.shields.io/badge/Node.js-20.19+-7a3b1e?style=flat-square&logo=nodedotjs&logoColor=e9dcb8&labelColor=1a110b">
+  <img alt="Socket.IO 4.8" src="https://img.shields.io/badge/Socket.IO-4.8-7a3b1e?style=flat-square&logo=socketdotio&logoColor=e9dcb8&labelColor=1a110b">
+  <img alt="oyuncu 1-4" src="https://img.shields.io/badge/oyuncu-1--4-5c1f1a?style=flat-square&labelColor=1a110b">
+  <img alt="dil Türkçe" src="https://img.shields.io/badge/dil-Türkçe-5c1f1a?style=flat-square&labelColor=1a110b">
+</p>
 
-Three.js istemci, Node.js + Socket.IO sunucu. Oyunun bütün kuralları sunucuda işler. Hazır oyun motoru kullanılmadı.
+<p align="center">
+  <b>Bir ile dört kişinin tarayıcıda birlikte oynadığı psikolojik korku oyunu.</b><br>
+  Marrow ailesi dış kapısını kumarda kaybetti. Şimdi onların masasındasın.
+</p>
 
-## Çalıştırma
+<p align="center">
+  <a href="#hemen-oyna">Hemen oyna</a> ·
+  <a href="#nasıl-oynanır">Nasıl oynanır</a> ·
+  <a href="#eve-gelenler">Eve gelenler</a> ·
+  <a href="docs/KURALLAR.md">Bütün kurallar</a> ·
+  <a href="#teknik">Teknik</a>
+</p>
 
-Node.js 20.19 veya üstü ve WebGL 2 destekleyen bir masaüstü tarayıcısı gerekir.
+<table>
+  <tr>
+    <td width="50%"><img src="docs/media/masa.jpg" alt="Masada, elinde kartlarla oturan oyuncunun gözünden oyun"></td>
+    <td width="50%"><img src="docs/media/kart.jpg" alt="Yakından Ziyaretçi kartı, yanında Yak ve Kullan seçenekleri"></td>
+  </tr>
+</table>
 
-**Windows'ta kısa yol:** `Baslat.bat` dosyasına çift tıkla. Kurar, derler, başlatır ve oyunu tarayıcıda açar.
+## Hemen oyna
+
+[Node.js](https://nodejs.org) 20.19 veya üstü ve bir masaüstü tarayıcısı yeter.
+
+**Windows:** depoyu indir, `Baslat.bat` dosyasına çift tıkla. Kurar, derler ve oyunu açar.
+
+**Diğerleri:**
 
 ```bash
 npm install
-npm run build      # ses kayıtlarını da indirir
+npm run build
 npm start          # http://localhost:3000
 ```
 
-Geliştirirken: `npm run dev` (http://localhost:5173, kod değişince kendini yeniler).
+Arkadaşlarınla oynamak, sesli sohbet ve geliştirme için: [docs/KURULUM.md](docs/KURULUM.md)
 
-| Komut | Ne yapar |
+## Nasıl oynanır
+
+1. **Sandalyene otur, kart oyna.** Oda kartları kabini büyütür, diğerleri evi değiştirir. Sıra herkese gelir.
+2. **Odaları ara.** Çekmeceler, belgeler ve ipuçları, dağıtılan görevleri çözer.
+3. **Üç mührü kır.** Biten her el bir mühür kırar ve evi biraz daha kızdırır.
+4. **Kapı kartını oyna ve kaç.** 95 saniyen var.
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/media/mutfak.jpg" alt="Mutfak"></td>
+    <td width="33%"><img src="docs/media/cocuk-odasi.jpg" alt="Çocuk odası"></td>
+    <td width="33%"><img src="docs/media/ayin-odasi.jpg" alt="Ayin odası"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/media/kutuphane.jpg" alt="Kütüphane"></td>
+    <td><img src="docs/media/tavan-arasi.jpg" alt="Tavan arası"></td>
+    <td><img src="docs/media/on-uc.jpg" alt="Eve karşı oynanan On Üç"></td>
+  </tr>
+</table>
+
+## Eve gelenler
+
+Hiçbiri kendiliğinden gelmez: onları bir kart, yanlış bir cevap ya da biten bir görev çağırır. Her birinin gitmek için bir şartı vardır.
+
+<table>
+  <tr>
+    <td width="20%"><img src="docs/media/uzun-misafir.jpg" alt="Uzun Misafir"></td>
+    <td width="20%"><img src="docs/media/surunen.jpg" alt="Sürünen"></td>
+    <td width="20%"><img src="docs/media/taklitci.jpg" alt="Taklitçi"></td>
+    <td width="20%"><img src="docs/media/manken.jpg" alt="Manken"></td>
+    <td width="20%"><img src="docs/media/golge.jpg" alt="Gölge"></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><b>Uzun Misafir</b><br><sub>Evdeki bütün ışıkları söndür.</sub></td>
+    <td align="center" valign="top"><b>Sürünen</b><br><sub>Fenerini yüzüne tut.</sub></td>
+    <td align="center" valign="top"><b>Taklitçi</b><br><sub>İki kişi birden yüzüne bakın.</sub></td>
+    <td align="center" valign="top"><b>Manken</b><br><sub>Bakarken kıpırdamaz. Bir odaya kapat.</sub></td>
+    <td align="center" valign="top"><b>Gölge</b><br><sub>Durduğu yerde bir ışık yak.</sub></td>
+  </tr>
+</table>
+
+Bir de çalan bir telefon var. Açana kadar susmaz, açınca sizin sesinizle konuşur.
+
+## Neler var
+
+| | |
 | --- | --- |
-| `npm run voices` | Eksik ses kayıtlarını indirir (`build` ve `dev` bunu kendiliğinden yapar) |
-| `npm test` | Birim, özellik ve simülasyon testleri; gerçek soketlerle gerçek sunucu |
-| `npm run test:e2e` | İki gerçek tarayıcı birlikte oynar (önce `npx playwright install chromium` ve `npm run build`) |
-| `npm run typecheck` | Katı TypeScript denetimi |
-| `npm run bake` | Doku, model ve ses efektlerini yeniden üretir (`ffmpeg` gerekir; üretilmiş halleri zaten içinde) |
+| **49 kart, 16 oda, 9 görev, 5 son** | Her gece kabin başka kurulur, dokuz görevden yedisi gelir |
+| **Yakınlık sesli sohbeti** | Arkadaşını durduğu yerden duyarsın. Yaratıklar da duyar |
+| **Gizli Anlaşma** | Ev birinizi kendi tarafına çekebilir. Masada suçla, ama yanılma |
+| **On Üç** | Eve karşı tek el kumar. Kaybedersen içeri biri girer |
+| **Gecenin kuralı** | Yedi kuraldan biri her gece oyunu değiştirir |
+| **Hayaletler** | Ölünce oyundan çıkmazsın: kapıları oynatır, duvarlara vurursun |
+| **Koleksiyon** | Biten geceler yeni kart, portre ve hikâye sayfası açar |
 
-`PORT` portu değiştirir. `HOLLOW_SEED` kabini ve desteyi, `HOLLOW_RULE` gecenin kuralını sabitler; denemeler için kullanışlıdır.
+## Teknik
 
-### Arkadaşlarla oynamak
+Hazır oyun motoru yok. İstemci Three.js, sunucu Node.js ve Socket.IO; ikisi de katı TypeScript. Oyunun bütün kuralları sunucuda işler, istemci yalnızca hareketi önceden tahmin eder. Doku, model ve ses efektleri depodaki kodla üretildi.
 
-- **Aynı ağda:** sunucuyu başlat ve ekrana yazdığı "Aynı ağdaki arkadaşların için" adresini ver. Güvenlik duvarı Node için izin isteyebilir.
-- **İnternet üzerinden:** Node çalıştıran ve WebSocket'e izin veren herhangi bir servise koy. Derleme komutu `npm install && npm run build`, başlatma komutu `npm start`. Kendi bilgisayarına tünel açmak da olur.
+```
+client/   Three.js istemcisi: çizim, ses, arayüz
+server/   maç, kartlar, görevler, yaratıkların yapay zekâsı, kabin üretimi
+shared/   iki tarafın ortak kuralları: çarpışma, hareket, kart ve oda tanımları
+tests/    birim ve simülasyon testleri, iki gerçek tarayıcıyla oynanan oyun
+tools/    doku, model, ses ve seslendirme araçları
+```
 
-Masayı kuran kişi dört harfli kodu paylaşır ya da koda tıklayıp davet bağlantısını kopyalar.
+```bash
+npm test           # birim, özellik ve bot testleri
+npm run test:e2e   # iki tarayıcı birlikte oynar
+npm run typecheck
+```
 
-### Sesli sohbet
+| Belge | İçinde ne var |
+| --- | --- |
+| [Kurallar](docs/KURALLAR.md) | Görevler, kartlar, yaratıklar, tuşlar |
+| [Kurulum](docs/KURULUM.md) | Arkadaşlarla oynamak, sesli sohbet, komutlar, seslendirme |
+| [Architecture](docs/ARCHITECTURE.md) | Nasıl çalıştığı; oda, kart ya da yaratık eklemek (İngilizce) |
+| [Status](docs/STATUS.md) | Ne sınandı, ne sınanmadı, bilinen sınırlar (İngilizce) |
+| [Assets](docs/ASSETS.md) | Her varlığın kaynağı ve lisansı (İngilizce) |
 
-Lobideki **Mikrofonu aç** düğmesi ya da oyunda V. Sesler oyuncular arasında doğrudan gider (WebRTC), sunucuya uğramaz ve kaydedilmez. Arkadaşını durduğu yerden duyarsın; uzaklaşınca kısılır, duvar arkasında boğulur. Yaratıklar da duyar: konuşmak birkaç adım, bağırmak evin yarısına ulaşır.
+## Yapım
 
-Tarayıcılar mikrofonu yalnızca `https` adreslerde ve `localhost`ta açar. Sunucu bu yüzden ikinci bir adres daha açar ve ekrana yazar: `https://<bilgisayarının adresi>:3443`. Sertifikayı kendisi ürettiği için tarayıcı bir kez uyarır; "Gelişmiş" deyip devam edin. İnternet üzerinden oynarken https veren bir servis ya da tünel (ör. Cloudflare Tunnel) kullan. Ev ağları doğrudan bağlantıya izin vermezse ses kurulamayabilir; oyunda TURN sunucusu yok. `SECURE_PORT` bu portu değiştirir, `0` kapatır.
+**Mustafa Tekin** · [@MustafaTek1n](https://github.com/MustafaTek1n)
 
-## Kurallar
+Oynanan kartlarla kurulan kabin fikri, Twisted Corridor'un "the cabin game" oyunundan esinlendi. O oyundan hiçbir kod, görsel, ses ya da isim kullanılmadı.
 
-**Amaç:** üç mührü kır, Kapı kartını oyna, süre bitmeden kaç.
-
-1. Masada senin rengindeki minderli **sandalyene** otur, kart çek ve oyna. Kartlar yalnızca otururken elindedir. Biri kart oynayınca **sıra** diğerine geçer; sırası gelen 45 saniye oynamazsa sıra ilerler. Biri peşindeyken oturamazsın. **Oda** kartları tahtalı bir kapıyı açar; hangisi olduğunu kat planından sen seçersin.
-2. Odalarda çekmeceleri ara ve kâğıtları oku. Gece **üç elden** oluşur: ilk iki elde ikişer, son elde üç görev çıkar. Eldeki görevler bitince bir mühür kırılır ve yeni el dağıtılır. Dokuz görevden her gece yedisi gelir:
-   - **Kazanı uyandır:** mutfaktaki kolu ve bodrumdaki vanayı aynı anda tutun.
-   - **Kasayı aç:** dört işareti çözün. Birden fazla oyuncu varsa herkes şifrenin başka satırlarını görür.
-   - **Hatıraları geri ver:** üç hatırayı bulup sunağa bırakın; çoğunuz çemberin içinde kalmalı.
-   - **Bebekleri oturt:** üç bebeği bulun. Taşırken kıkırdarlar.
-   - **Saati kur:** üç tanığın ifadesinden son elin saatini çıkarın. Salondaki saati ona getirip holdekini vurun.
-   - **Portreleri duvara çevir:** tavan arasındaki listeyi bulun, dört aile portresini o sırayla çevirin. Şaşırırsanız hepsi geri döner.
-   - **Nöbeti tut:** biri Misafir Odası olmak üzere dört odada aynı anda mum yansın.
-   - **Aynaya bak:** yatak odasında ışığı ve fenerleri söndürün, 40 saniye aynadan gözünüzü ayırmayın.
-   - **Arkana bakmadan yürü:** Uzun Koridor'u tek başına, arkana bakmadan yürü.
-3. Üçüncü mühürden sonra masada **Kapı** belirir. Oylamayla oynanır, sonra kaçmak için 95 saniyeniz vardır.
-
-### Masada neler olur
-
-- **Bedel kartları** güçlüdür ama bedelini hemen alır: canının yarısı, fenerinin pili ya da bir arkadaşının kartı.
-- **On Üç:** eve karşı tek el. On üçe evden çok yaklaş ama geçme; beraberlik evindir. Kazanırsan bir görev bir adım ilerler, kaybedersen içeri bir yaratık gelir. Dikkatli oynayan yaklaşık %43 kazanır.
-- **Gizli Anlaşma** (en az iki kişi): ev birinizi gizlice kendi tarafına çeker, bazen de hiç kimseyi. O kişi G ile en yakındakini eve gösterir ve içeride başka biri kalırsa kazanır. Masada **Birini suçla** ile oylarsınız: doğruysa anlaşma bozulur, yanlışsa suçlayan yaralanır.
-- **Gecenin kuralı:** her gece yedi kuraldan biri geçerlidir (Yorgun Fenerler, Huzursuz Kapılar, İnce Duvarlar, Sabırsız Masa, Kırılgan Gece, Kararsız Ampuller, Nefes Kesen Soğuk). Tab'a basınca görünür.
-
-**Ölünce** oyundan çıkmazsın. Hayalet olursun: kapılardan geçer, kapıları ve ışıkları oynatır, F ile duvara vurup yaratıkları kendine çekersin. Yaşayanlar seni görmez ve duymaz.
-
-**Koleksiyon:** biten her gece bir şey açar, kazanılan gece iki: yeni kart, portre ya da hikâye sayfası (11 tane). Bu tarayıcıda saklanır.
-
-### Yaratıklar
-
-Hiçbir yaratık kendiliğinden gelmez. Onu bir kart, masanın sorduğu soruya verilen yanlış cevap ya da biten bir görev çağırır. Her görevden sonra (sonuncusu hariç) ev bir yaratık kartı oynar ve bunu önceden söyler. Gelen yaratık, şartı yerine gelene kadar gitmez; şart ekranın sol üstünde kırmızı yazar.
-
-| Kart | Gelen | Nasıl gider |
-| --- | --- | --- |
-| Ziyaretçi | Uzun Misafir | Evdeki bütün ışıkları söndür |
-| Unutulan Misafir | Unutulan Misafir | Gramofonu çal, şarkı bitene dek (20 sn) odada kal |
-| Yukarıda Bir Şey | Sürünen | Fenerini yüzüne tut: 3 kez, tek başınaysan 2 |
-| Ev Aç | Aç Sürünen | Masada kart yak: 3 kart, tek başınaysan 2 |
-| Manken | Manken | Bakarken kıpırdamaz, kapı açamaz: bir odada bırak, çık ve o odanın bütün kapılarını kapat |
-| Gölge | Gölge | Işıkları söndürür. Durduğu odanın ışığını yak ya da yanında mum yak: 3 kez, tek başınaysan 2 |
-| Çalan Telefon | (bedeni yok) | Çalan telefonu bul ve aç: 3 kez, tek başınaysan 2. Sizin sesinizle konuşur, duyduğu olmadıysa kendi repliklerini söyler |
-| Davetsiz | Taklitçi | İki kişi birden yüzüne bakın; tek başınaysan fenerini yüzünde tut |
-
-**Dehşet** zamanla, gürültüyle ve kötü kartlarla artar. 100'e varınca son çağrı başlar: 70 saniyede düşüremezseniz ev kazanır. Herkes düşerse de ev kazanır. Kimse kart oynamazsa ev kendi kartını oynar.
-
-Beş son var. Sonuncusu beş gerçeği ve doğru ismi ister.
-
-**Süre:** bir gece kabaca 30-60 dakika sürecek şekilde ayarlandı. Ayarlar: `shared/constants.ts` içinde `HANDS` (elde kaç görev), `server/game/cardplay.ts` içinde kart çekme ve `hungerSpan` süreleri.
-
-**Ekran:** yalnızca değişen ya da dikkat isteyen şey görünür. Gerisi için Tab'ı basılı tut.
-
-**Tuşlar:** WASD yürü, Shift koş, Ctrl ya da C çömel, E kullan (basılı tut: ara, yardım et), F fener, 1-4 pil / ilk yardım / mum / çivi, Q işaret, V mikrofon, Tab (basılı tut) eşyalar, görevler ve gecenin kuralı, J günlük ve kat planı, T yaz, Y / N oy, Esc durakla.
-
-## Seslendirme
-
-Anlatıcı, yaratıklar ve belgeler ElevenLabs (elevenlabs.io) ile seslendirildi. Kayıtlar `client/public/voice` klasöründedir. Yeni üretilenler `tools/voice-links.json` içindeki bağlantılardan derlemede iner (kişisel bağlantılar olduğu için bu dosya depoya girmez); bu bağlantılar iki günde geçersiz olur, bir kez inen dosya klasörde kalır. Kaydı olmayan replikler yalnızca yazıyla görünür.
-
-- Kim ne söylüyor: `tools/voice-script.ts` (`npx tsx tools/voice-script.ts` metinleri ve karakter sayısını yazar).
-- Yeni kayıt eklemek: metni ElevenLabs'te üret, kelime zamanlı yanıtı `npx tsx tools/voice-import.ts yanit.json` ile içeri al, `npm run build` ile indir, sonra `npx tsx tools/voice-cut.ts` ile kesimleri sessizliğe oturt (`ffmpeg` gerekir).
-- Henüz kaydı olmayanlar: `aldous` (3 belge).
-- **Lisans:** ElevenLabs'in ücretsiz planında üretilen sesler ticari amaçla kullanılamaz ve paylaşırken ElevenLabs'i belirtmek gerekir. Oyunu satacaksan bu kayıtları ücretli bir planda yeniden üret.
-
-## Belgeler (İngilizce)
-
-- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): nasıl çalıştığı; oda, kart, eşya ya da yaratık eklemek
-- [docs/STATUS.md](docs/STATUS.md): neyin yapıldığı, nasıl sınandığı, neyin neden sadeleştirildiği
-- [docs/ASSETS.md](docs/ASSETS.md): her varlığın kaynağı ve lisansı
+Seslendirme [ElevenLabs](https://elevenlabs.io) ile üretildi. Kayıtlar ücretsiz planla yapıldığı için **ticari amaçla kullanılamaz** ve paylaşırken ElevenLabs belirtilmelidir. Yazı tiplerinin lisansı `client/src/fonts/OFL.txt` dosyasındadır.

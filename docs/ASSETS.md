@@ -24,3 +24,5 @@ Poly Haven, Kenney and OpenGameArt were considered. The build environment could 
 | typescript, playwright, sharp | Apache-2.0 |
 | Hollow Fell, Hollow Fell SC: IM Fell English by Igino Marini plus ğ Ğ İ ş Ş, renamed as the licence asks (`tools/fonts/make-fonts.py`) | SIL Open Font License 1.1 |
 | Special Elite (Astigmatic) | Apache-2.0 |
+
+The pictures in `docs/media` are screenshots of this game.
